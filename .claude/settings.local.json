@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(netstat -ano)",
+      "Bash(kill -f 53392)",
+      "Bash(taskkill /PID 53392 /F)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(npx vite *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(awk '{print $5}')",
+      "Bash(cmd.exe /c \"netstat -ano | findstr :3000\")",
+      "Bash(taskkill -f -pid 53392)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(taskkill -f -im node.exe)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git --version)",
+      "Bash(git remote *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
